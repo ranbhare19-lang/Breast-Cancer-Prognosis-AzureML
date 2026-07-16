@@ -38,4 +38,4 @@ Records: 569 patients | Features: 30 | Classes: Malignant (357), Benign (212)
 
 ## Files
 - breast_cancer_prognosis.py — full Python implementation
-- research_paper.pdf — original Azure ML academic paper
+- Enhancing Prognosis of Breast Cancer Using AzureML.pdf — original Azure ML academic paper
